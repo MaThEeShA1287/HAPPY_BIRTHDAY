@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+<title>Happy Birthday — RANODA METHSISI</title>
+  <link rel="icon" type="image/x-icon" href="ALBUM.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --accent1:#ff6fb5;
+    --accent2:#ffd07a;
+    --glass: rgba(255,255,255,0.08);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;font-family:Inter, Poppins, system-ui, -apple-system, Arial}
+  body{
+    background: #000;
+    color:#fff;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    display:flex;align-items:center;justify-content:center;
+    padding:12px;
+  }
+
+  /* phone frame style (centered) */
+  .phone{
+    width:360px; /* typical phone width */
+    max-width:92vw;
+    height:780px; /* tall portrait */
+    border-radius:36px;
+    overflow:hidden;
+    position:relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+    background-image: url('akka photo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  /* soft gradient overlay */
+  .phone::after{
+    content:'';position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.45));pointer-events:none;
+  }
+
+  .content{
+    position:absolute;inset:20px;border-radius:18px;padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+  }
+
+  /* header */
+  header{width:100%;display:flex;justify-content:space-between;align-items:center}
+  .date{font-size:13px;opacity:0.9}
+  .controls{display:flex;gap:8px}
+
+  /* main card */
+  .card{
+    width:100%;background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+    border-radius:14px;padding:14px;text-align:center;backdrop-filter: blur(6px);
+  }
+  .title{font-family:'Great Vibes', cursive;font-size:42px;line-height:1;color:var(--accent1);text-shadow:0 8px 30px rgba(0,0,0,0.6)}
+  .subtitle{font-weight:700;margin-top:6px;font-size:14px;color:#fff}
+  .msg{margin-top:12px;font-size:15px;line-height:1.5;color:rgba(255,255,255,0.95)}
+
+  /* audio controls */
+  .player{width:100%;margin-top:12px;display:flex;flex-direction:column;gap:10px}
+  .play-row{display:flex;align-items:center;gap:10px}
+  .play-btn{width:56px;height:56px;border-radius:12px;border:0;background:linear-gradient(180deg,var(--accent1),var(--accent2));display:grid;place-items:center;font-weight:800;color:#111;font-size:18px;box-shadow:0 10px 30px rgba(0,0,0,0.45)}
+  .track{flex:1;display:flex;flex-direction:column;gap:4px}
+  .track .name{font-weight:700;font-size:14px}
+  .track .meta{font-size:12px;opacity:0.9}
+  .progress{height:8px;background:rgba(255,255,255,0.06);border-radius:10px;overflow:hidden;cursor:pointer}
+  .progress > i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--accent1),var(--accent2))}
+
+  .small-controls{display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:13px}
+  .btn{background:var(--glass);border-radius:10px;padding:8px 10px;font-weight:700;border:0;color:#fff}
+
+  /* confetti hearts */
+  .effects{position:absolute;inset:0;pointer-events:none}
+  .particle{position:absolute;opacity:0;transform-origin:center;animation:rise linear infinite}
+  @keyframes rise{0%{opacity:1;transform:translateY(0) rotate(0) scale(1)}100%{opacity:0;transform:translateY(-420px) rotate(720deg) scale(0.6)}}
+
+  /* footer */
+  footer{width:100%;display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:6px}
+  .signature{font-size:13px;opacity:0.9}
+
+  /* responsive tweaks */
+  @media (max-width:420px){
+    .phone{height:720px}
+    .title{font-size:36px}
+  }
+.album{
+    width:120px;
+    height:120px;
+    border-radius:20px;
+    object-fit:cover;
+    margin-bottom:16px;
+    box-shadow:0 0 18px rgba(255,0,150,0.7), 0 0 28px rgba(255,150,255,0.6);
+    animation: glowPulse 2.5s infinite ease-in-out,
+               rotateSlow 14s linear infinite,
+               heartbeat 1.8s infinite;
+    border:3px solid rgba(255,120,200,0.8);
+}
+
+@keyframes glowPulse{
+  0%{ box-shadow:0 0 12px rgba(255,80,180,0.7),0 0 22px rgba(255,160,240,0.6);} 
+  50%{ box-shadow:0 0 22px rgba(255,120,220,1),0 0 38px rgba(255,180,255,0.9);} 
+  100%{ box-shadow:0 0 12px rgba(255,80,180,0.7),0 0 22px rgba(255,160,240,0.6);} 
+}
+
+@keyframes rotateSlow{
+  from{ transform:rotate(0deg);} to{ transform:rotate(360deg);} 
+}
+
+@keyframes heartbeat{
+  0%,100%{ transform:scale(1);} 
+  15%{ transform:scale(1.08);} 
+  30%{ transform:scale(0.97);} 
+  45%{ transform:scale(1.06);} 
+  60%{ transform:scale(1);} 
+} 
+</style>
+</head>
+<body>
+
+<div class="phone" role="application" aria-label="Birthday card for Ranoda Methsisi">
+  <div class="content">
+    <header>
+      <div class="date" id="date"> </div>
+      <div class="controls">
+        <button class="btn" id="muteBtn" aria-label="Mute toggle">🔊</button>
+        <button class="btn" id="loopBtn" aria-label="Loop toggle">🔁</button>
+      </div>
+    </header>
+
+    <main style="width:100%;display:flex;flex-direction:column;align-items:center;gap:10px">
+      <div class="card">
+        <img src="ALBUM.jpg" alt="Album Art" class="album">
+        <div class="title">Happy Birthday</div>
+        <div class="subtitle">RANODA METHSISI 🎉</div>
+        <div class="msg" id="message">
+          Dear Ranoda,<br>
+          Wishing you a day full of laughter, sweet memories. May every moment of your life be filled with joy and your dreams lead to beautiful places.
+        </div>
+
+        <div class="player" aria-hidden="false">
+          <div class="play-row">
+            <button id="playBtn" class="play-btn" aria-label="Play/Pause">▶</button>
+            <div class="track">
+              <div class="name" id="trackName">Your Song Title</div>
+              <div class="meta" id="trackMeta">Artist — Album</div>
+            </div>
+          </div>
+
+          <div class="progress" id="progress"><i></i></div>
+          <div class="small-controls">
+            <div id="timeCur">0:00</div>
+            <div id="timeDur">0:00</div>
+          </div>
+        </div>
+
+      </div>
+
+      <footer>
+        <div class="signature">— HAPPY BIRTHDAY</div>
+      </footer>
+    </main>
+
+  </div>
+
+  <div class="effects" id="effects"></div>
+</div>
+
+<!-- audio element (replace source with your music file name) -->
+<audio id="audio" src="Happy Birthday Song Original 🎈🥳.mp3" preload="metadata"></audio>
+
+<script>
+  // date
+  const dateEl = document.getElementById('date');
+  const now = new Date();
+  dateEl.textContent = now.toLocaleDateString(undefined, { year:'numeric', month:'long', day:'numeric' });
+
+  // audio controls
+  const audio = document.getElementById('audio');
+  const playBtn = document.getElementById('playBtn');
+  const progress = document.getElementById('progress');
+  const progressFill = progress.querySelector('i');
+  const timeCur = document.getElementById('timeCur');
+  const timeDur = document.getElementById('timeDur');
+  const muteBtn = document.getElementById('muteBtn');
+  const loopBtn = document.getElementById('loopBtn');
+
+  // Attempt to start muted autoplay (some browsers allow muted autoplay)
+  audio.muted = true;
+  audio.play().catch(()=>{});
+
+  // Update duration when ready
+  audio.addEventListener('loadedmetadata', ()=>{
+    timeDur.textContent = formatTime(audio.duration);
+  });
+
+  // Play/pause toggle
+  playBtn.addEventListener('click', ()=>{
+    if(audio.paused){
+      audio.play().catch(()=>{});
+    } else audio.pause();
+  });
+
+  audio.addEventListener('play', ()=>{ playBtn.textContent = '▮▮'; startEffects(); });
+  audio.addEventListener('pause', ()=>{ playBtn.textContent = '▶'; stopEffects(); });
+
+  // time update
+  audio.addEventListener('timeupdate', ()=>{
+    timeCur.textContent = formatTime(audio.currentTime);
+    const pct = (audio.currentTime / (audio.duration || 1)) * 100;
+    progressFill.style.width = pct + '%';
+  });
+
+  // seek
+  progress.addEventListener('click', (e)=>{
+    if(!audio.duration) return;
+    const rect = progress.getBoundingClientRect();
+    const x = e.clientX - rect.left; const pct = x / rect.width;
+    audio.currentTime = pct * audio.duration;
+  });
+
+  // mute toggle
+  muteBtn.addEventListener('click', ()=>{
+    audio.muted = !audio.muted; muteBtn.textContent = audio.muted ? '🔇' : '🔊';
+  });
+
+  // loop toggle
+  loopBtn.addEventListener('click', ()=>{ audio.loop = !audio.loop; loopBtn.style.opacity = audio.loop?1:0.7; });
+
+  // mobile: first touch should unmute and start audio with sound
+  function enableSoundOnGesture(){
+    function once(){
+      audio.muted = false; audio.play().catch(()=>{});
+      window.removeEventListener('touchstart', once);
+      window.removeEventListener('click', once);
+    }
+    window.addEventListener('touchstart', once, {passive:true});
+    window.addEventListener('click', once, {once:true});
+  }
+  enableSoundOnGesture();
+
+  function formatTime(t){ if(!isFinite(t)) return '0:00'; const m=Math.floor(t/60); const s=Math.floor(t%60); return m+':'+String(s).padStart(2,'0'); }
+
+  // simple celebratory particles while playing
+  const effects = document.getElementById('effects');
+  let effectInterval;
+  function startEffects(){ effectInterval = setInterval(()=>{ for(let i=0;i<4;i++) spawnParticle(); }, 220); }
+  function stopEffects(){ clearInterval(effectInterval); }
+
+  function spawnParticle(){
+    const p = document.createElement('div'); p.className = 'particle';
+    const size = 8 + Math.random()*18; p.style.width = size+'px'; p.style.height = size+'px';
+    p.style.left = (10 + Math.random()*80) + '%';
+    p.style.bottom = (20 + Math.random()*10) + 'px';
+    p.style.background = randomGradient();
+    p.style.animationDuration = (3 + Math.random()*2) + 's';
+    effects.appendChild(p);
+    setTimeout(()=> p.remove(), 5000);
+  }
+  function randomGradient(){
+    const a = ['#ff7ab6','#ffd27a','#7ad3ff','#b6ff8e','#d9a7ff','#ffb6a7'];
+    const c1 = a[Math.floor(Math.random()*a.length)];
+    const c2 = a[Math.floor(Math.random()*a.length)];
+    return `linear-gradient(180deg, ${c1}, ${c2})`;
+  }
+
+  // set default track info from filename if present
+  (function setDefaultTrackInfo(){
+    const src = audio.getAttribute('src') || '';
+    if(src){
+      const name = src.split('/').pop().replace(/\.[^/.]+$/, '');
+      document.getElementById('trackName').textContent = decodeURIComponent(name);
+      document.getElementById('trackMeta').textContent = 'Uploaded music';
+    }
+  })();
+
+  // Accessibility: space toggles play/pause
+  document.addEventListener('keydown', (e)=>{ if(e.code==='Space'){ e.preventDefault(); playBtn.click(); } });
+
+</script>
+</body>
+</html>
